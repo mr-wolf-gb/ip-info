@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  ip-info:
+    build: .
+    container_name: ip-info
+    ports:
+      - "8888:80"
+    restart: always
